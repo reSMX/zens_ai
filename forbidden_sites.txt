@@ -1,0 +1,26 @@
+# forbidden_sites.txt
+# Список запрещённых сайтов, по одному на строку
+pornhub.com
+xvideos.com
+xnxx.com
+redtube.com
+youporn.com
+brazzers.com
+xhamster.com
+spankbang.com
+porn.com
+rutube.org
+efukt.com
+hclips.com
+tnaflix.com
+pornhub.org
+pornhubpremium.com
+navalny.com
+ovdinfo.org
+zona.media
+meduza.io
+mbk-news.appspot.com
+rferl.org
+khodorkovsky.com
+doxa.team
+t.me
